@@ -1,0 +1,28 @@
+h1{
+  font-size: 50px;  
+}
+body{
+  text-align: center;
+  background-color: antiquewhite;
+}
+#sandwich{
+  height: 200px;
+  border-radius: 10px;
+}
+h2{
+  font-size: 35px;
+}
+select{
+  font-size: 30px;
+}
+.Recipe{
+  background-color: rgb(193, 137, 215);
+  border-radius: 10px;
+  text-align: center;
+  margin: 100px;
+  padding: 10px;
+  color: whitesmoke;
+}
+p{
+  font-size: 25px;
+}
